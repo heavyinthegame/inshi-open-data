@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-11-02",
+    "updatedAt": "2026-11-23",
     "source": "https://inshihub.com/resources/official-past-exams",
     "description": "院試hub が整備する大学院入試の公式過去問リンク集。問題本文は含まれません。引用・参照可。",
     "license": "CC BY 4.0 (要 inshihub.com への帰属表示)"
@@ -86,8 +86,9 @@
           "yearRange": "2001〜2020、2024〜2026",
           "officialAnswerAvailability": "none",
           "englishHandling": "外国語（英語）と専門語学の問題は著作権上の理由で非掲載。受験年度の英語評価方法は募集要項で確認。",
-          "lastConfirmedAt": "2026-10-19",
-          "note": "入学年度と実施年を併記。2026年度総合科目は2025年7月19日実施、210分で15問から3問選択。2026年度の出題意図は掲載されているが、解答例は掲載なし。2021〜2023年度の問題へのリンクは同一覧にない。"
+          "lastConfirmedAt": "2026-11-20",
+          "note": "入学年度と実施年を併記。2026年度総合科目は2025年7月19日実施、210分で15問から3問選択。2026年度の出題意図は掲載されているが、解答例は掲載なし。2021〜2023年度の問題へのリンクは同一覧にない。",
+          "relatedProductPath": "/grad-schools/tokyo-university/graduate-school-of-arts-and-sciences/basic-science"
         },
         {
           "departmentName": "数理科学研究科 数理科学専攻（修士）",
@@ -162,8 +163,9 @@
           "yearRange": "2015〜2020、2023、2024A/B、2025A/B、2026A/B",
           "officialAnswerAvailability": "none",
           "englishHandling": "TOEFL iBT など外部英語試験の扱いは募集要項で確認。公式過去問ページでは日本語版と英語版の問題PDFを年度・日程別に案内。",
-          "lastConfirmedAt": "2026-07-05",
-          "note": "メディカルサイエンス群・情報生命科学群共通の筆記試験として、専門科目の問題PDFと一部年度の日程別出題意図を公開。2021年度・2022年度の専門科目PDFは同ページで公開確認できないため対象外。"
+          "lastConfirmedAt": "2026-11-20",
+          "note": "メディカルサイエンス群・情報生命科学群共通の筆記試験として、専門科目の問題PDFと一部年度の日程別出題意図を公開。2021年度・2022年度の専門科目PDFは同ページで公開確認できないため対象外。",
+          "relatedProductPath": "/grad-schools/tokyo-university/graduate-school-of-frontier-sciences/medical-information-life-science"
         },
         {
           "departmentName": "理学系研究科 物理学専攻（修士）",
@@ -451,6 +453,64 @@
           "lastConfirmedAt": "2026-11-02",
           "note": "現代政治分析は、2026年度に政治学・政治過程論・行政学・公共政策の4分野8問、2025年度に前3分野6問があり、それぞれから2問を選びます。教材では選択対象全14問の独自答案例と詳解を33ページに収録します。公式冊子では分野ごとに問題1・2の番号を繰り返すため、教材は分野名を添えた通し番号で対応を示します。筆答実施日は2026年度入学が2025年9月5日、2025年度入学が2024年9月6日で、アップロード年月を実施日と扱いません。専門2科目合計180分という指定を本科目だけの時間と読み替えないでください。制度・選挙データは原題が指定した時点にそろえ、理論の前提、比較と反論、政策評価の成立条件を解説します。公式解答例は掲載されていません。原題・原図・引用文、他の専門科目・英語・口述は非収録です。",
           "relatedProductPath": "/grad-schools/kyoto-university/graduate-school-of-government/contemporary-political-analysis"
+        },
+        {
+          "departmentName": "理学研究科 化学専攻 修士課程 物理学（基礎科目・専門科目）",
+          "url": "http://www.kuchem.kyoto-u.ac.jp/master_past_issues.html",
+          "yearRange": "2023〜2027年度",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-20",
+          "note": "化学専攻の公式ページで2023〜2027年度の問題PDFを確認しました。教材は物理学の基礎科目・専門科目を5回分収録し、力学・電磁気・波動、量子力学、統計力学を扱います。他の分野の科目は別の教材です。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/kyoto-university/graduate-school-of-science/chemistry-physics"
+        },
+        {
+          "departmentName": "理学研究科 化学専攻 修士課程 物理化学（基礎科目・専門科目）",
+          "url": "http://www.kuchem.kyoto-u.ac.jp/master_past_issues.html",
+          "yearRange": "2023〜2027年度",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-20",
+          "note": "化学専攻の公式ページで2023〜2027年度の問題PDFを確認しました。教材は物理化学の基礎科目・専門科目を5回分収録し、熱力学と化学平衡、分光学、反応速度論、溶液化学、量子化学を扱います。他の分野の科目は別の教材です。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/kyoto-university/graduate-school-of-science/chemistry-physical-chemistry"
+        },
+        {
+          "departmentName": "理学研究科 化学専攻 修士課程 無機化学（基礎科目・専門科目）",
+          "url": "http://www.kuchem.kyoto-u.ac.jp/master_past_issues.html",
+          "yearRange": "2023〜2027年度",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-20",
+          "note": "化学専攻の公式ページで2023〜2027年度の問題PDFを確認しました。教材は無機化学の基礎科目・専門科目を5回分収録し、原子と結晶の構造、錯体化学、固体化学と状態図、無機電気化学を扱います。他の分野の科目は別の教材です。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/kyoto-university/graduate-school-of-science/chemistry-inorganic-chemistry"
+        },
+        {
+          "departmentName": "理学研究科 化学専攻 修士課程 生化学（基礎科目・専門科目）",
+          "url": "http://www.kuchem.kyoto-u.ac.jp/master_past_issues.html",
+          "yearRange": "2023〜2027年度",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-20",
+          "note": "化学専攻の公式ページで2023〜2027年度の問題PDFを確認しました。教材は生化学の基礎科目・専門科目を5回分収録し、核酸とタンパク質、酵素、代謝と光合成、DNA複製と修復、遺伝子発現、膜輸送を扱います。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/kyoto-university/graduate-school-of-science/chemistry-biochemistry"
+        },
+        {
+          "departmentName": "理学研究科 化学専攻 修士課程 有機化学（基礎科目・専門科目）",
+          "url": "http://www.kuchem.kyoto-u.ac.jp/master_past_issues.html",
+          "yearRange": "2023〜2027年度",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-20",
+          "note": "化学専攻の公式ページで2023〜2027年度の問題PDFを確認しました。教材は有機化学の基礎科目・専門科目を5回分収録し、反応と主生成物、反応機構と酸性度、構造決定、全合成を扱います。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/kyoto-university/graduate-school-of-science/chemistry-organic-chemistry"
+        },
+        {
+          "departmentName": "人間・環境学研究科（修士課程）専門科目",
+          "url": "https://www.h.kyoto-u.ac.jp/entrance_exam/gr/example/",
+          "yearRange": "2026〜2027年度",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-23",
+          "note": "人間・環境学研究科の公式ページで2026〜2027年度の専門科目の問題を確認しました。2025年度以前は館内閲覧のみのため教材に含めていません。教材は数理・情報科学、認知・行動・健康科学、物理学・化学・物質科学の3冊です。問題本文・原図は非収録です。",
+          "relatedProductPaths": [
+            "/grad-schools/kyoto-university/graduate-school-of-human-and-environmental-studies/mathematical-and-information-sciences",
+            "/grad-schools/kyoto-university/graduate-school-of-human-and-environmental-studies/cognitive-and-behavioral-sciences",
+            "/grad-schools/kyoto-university/graduate-school-of-human-and-environmental-studies/natural-sciences-physics-and-chemistry"
+          ]
         }
       ]
     },
@@ -504,8 +564,9 @@
           "yearRange": "2018〜2026年度",
           "officialAnswerAvailability": "none",
           "englishHandling": "2027年4月一般は外部スコアで評価。TOEICは紙の認定証原本、TOEFLは電子送付と本人用レポート印刷の両方が必要。スコア未提出は英語0点。",
-          "lastConfirmedAt": "2026-09-26",
-          "note": "博士前期課程の化学問題を年度別PDFで公開。英語は現行募集要項の外部スコア提出条件を確認してください。"
+          "lastConfirmedAt": "2026-11-20",
+          "note": "博士前期課程の化学問題を年度別PDFで公開。英語は現行募集要項の外部スコア提出条件を確認してください。",
+          "relatedProductPath": "/grad-schools/osaka-university/graduate-school-of-science/chemistry"
         },
         {
           "departmentName": "基礎工学研究科（8領域）",
@@ -549,6 +610,15 @@
             "/grad-schools/osaka-university/graduate-school-of-economics/microeconomics",
             "/grad-schools/osaka-university/graduate-school-of-economics/macroeconomics"
           ]
+        },
+        {
+          "departmentName": "理学研究科 高分子科学専攻（博士前期課程）",
+          "url": "https://www.chem.sci.osaka-u.ac.jp/graduate/mms/exam/index.html",
+          "yearRange": "2022〜2026年度",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-21",
+          "note": "高分子科学専攻の公式ページで2022〜2026年度の化学I・化学IIの問題を確認しました。解答例は公開されていません。教材は全74問・274設問を255ページに収録します。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/osaka-university/graduate-school-of-science/macromolecular-science"
         }
       ]
     },
@@ -677,6 +747,24 @@
           "lastConfirmedAt": "2026-11-01",
           "note": "経済学の基礎問題と経済数学の問題・解答例を公開。2025年度は経営学の基礎問題もある。対応する解答・解説集は経済学の基礎問題2回分で、経済数学・経営学は収録していない。",
           "relatedProductPath": "/grad-schools/tohoku-university/faculty-of-economics/economics"
+        },
+        {
+          "departmentName": "理学研究科 地球物理学専攻（博士課程前期2年の課程）数物系科目",
+          "url": "http://www.gp.tohoku.ac.jp/entrance-exams/entrance-exams-top.html",
+          "yearRange": "2022〜2026年度（過去5年間）",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-20",
+          "note": "専攻の公式ページで2022〜2026年度の数物系科目の問題を確認しました。各回7問から4問を選ぶ形式で、教材は全35問・115設問を155ページに収録します。英語は含みません。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/tohoku-university/graduate-school-of-science/geophysics"
+        },
+        {
+          "departmentName": "理学研究科 化学専攻（博士課程前期2年の課程）",
+          "url": "http://www.chem.tohoku.ac.jp/entrance/graduate/index.html",
+          "yearRange": "2023〜2027年度（過去5年分）",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-23",
+          "note": "化学専攻の公式ページで2023〜2027年度の化学の問題を確認しました。解答例は公開されていません。教材は全70問・184設問を256ページに収録します。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/tohoku-university/graduate-school-of-science/chemistry"
         }
       ]
     },
@@ -734,12 +822,15 @@
           "yearRange": "2023〜2026（博士前期課程）",
           "officialAnswerAvailability": "none",
           "englishHandling": "2027年度夏はTOEIC L&R公開テスト・TOEFL iBT（Home Edition可）・IELTS・Duolingo。2024年4月1日以降の成績、2026年7月21日16時必着。コピー・印刷は所定の手書き記載と署名または捺印が必要。",
-          "lastConfirmedAt": "2026-10-16",
+          "lastConfirmedAt": "2026-11-20",
           "note": "数理情報学・複雑系科学・社会情報学・心理・認知科学・情報システム学・知能システム学の6専攻の問題PDFを年度別に掲載。著作権の関係で一部削除があり、全文は情報学研究科教務学生係窓口で事前予約のうえ閲覧できる。解答例は非公開。",
           "relatedProductPaths": [
             "/grad-schools/nagoya-university/graduate-school-of-informatics/complex-systems-science",
             "/grad-schools/nagoya-university/graduate-school-of-informatics/intelligent-systems",
-            "/grad-schools/nagoya-university/graduate-school-of-informatics/mathematical-informatics"
+            "/grad-schools/nagoya-university/graduate-school-of-informatics/mathematical-informatics",
+            "/grad-schools/nagoya-university/graduate-school-of-informatics/social-informatics",
+            "/grad-schools/nagoya-university/graduate-school-of-informatics/psychological-and-cognitive-sciences",
+            "/grad-schools/nagoya-university/graduate-school-of-informatics/information-systems"
           ]
         },
         {
@@ -760,6 +851,15 @@
           "lastConfirmedAt": "2026-11-01",
           "note": "経済・経営に関する基礎的な問題を2年度分公開。2026年度は正解・解答例（解答のポイント）と出題の意図、2025年度は出題の意図を掲載している。対応する解答・解説集は両年度の専門科目を対象とする。",
           "relatedProductPath": "/grad-schools/nagoya-university/faculty-of-economics/economics-and-management"
+        },
+        {
+          "departmentName": "理学研究科 理学専攻 物質・生命化学領域",
+          "url": "https://www.chem.nagoya-u.ac.jp/exam/",
+          "yearRange": "2020〜2026年度",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-23",
+          "note": "化学系の公式ページで過去の筆記試験を確認しました。2021年度はオンラインの選択式試験のため教材に含めていません。教材は2020・2022〜2026年度の全55問・381設問を299ページに収録します。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/nagoya-university/graduate-school-of-science/chemistry"
         }
       ]
     },
@@ -863,8 +963,9 @@
           "url": "http://www.cstf.kyushu-u.ac.jp/japanese/admission/exam",
           "yearRange": "2024〜2026年度",
           "officialAnswerAvailability": "none",
-          "lastConfirmedAt": "2026-10-16",
-          "note": "機能物質化学の年度別問題PDFを公開。ページ上部には旧専攻群と古い英語条件もあるため、出願条件は現行の工学府募集要項で確認する。分子生命工学は別窓口。"
+          "lastConfirmedAt": "2026-11-20",
+          "note": "機能物質化学の2024〜2026年度の問題PDFを公式ページで確認しました。解答例は公開されていません。ページ上部には旧専攻群と古い英語条件もあるため、出願条件は現行の工学府募集要項で確認してください。教材は物理化学・無機化学・分析化学・有機化学・高分子化学の全57問・210設問を182ページに収録します。科学英語、問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/kyushu-university/graduate-school-of-engineering/applied-chemistry"
         },
         {
           "departmentName": "工学府 量子物理工学専攻",
@@ -881,6 +982,15 @@
           "officialAnswerAvailability": "none",
           "lastConfirmedAt": "2026-10-16",
           "note": "2025・2026年度の入試問題PDFと2018年度の力学を公開。一般選抜タイプⅠ・Ⅱで専門科目の選択条件が異なる。現在の出願条件は工学府募集要項で確認する。"
+        },
+        {
+          "departmentName": "理学府 化学専攻（修士課程）",
+          "url": "https://www.scc.kyushu-u.ac.jp/application/",
+          "yearRange": "2022〜2027年度",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-23",
+          "note": "化学専攻の公式ページで2022〜2027年度の化学の問題を確認しました。解答例は公開されていません。教材は全124問・337設問を373ページに収録します。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/kyushu-university/graduate-school-of-science/chemistry"
         }
       ]
     },
@@ -983,6 +1093,15 @@
           "relatedProductPaths": [
             "/grad-schools/hokkaido-university/graduate-school-of-chemical-sciences-and-engineering/comprehensive-basic-chemistry"
           ]
+        },
+        {
+          "departmentName": "経済学院 現代経済経営専攻（修士課程）経済学",
+          "url": "https://www.econ.hokudai.ac.jp/e_exam/daigakuin/pqc/",
+          "yearRange": "2024〜2026年度 第1次・第2次募集",
+          "officialAnswerAvailability": "full",
+          "lastConfirmedAt": "2026-11-23",
+          "note": "経済学院の公式ページで2024〜2026年度の経済学（マクロ及びミクロ経済学）の問題と解答例を確認しました。教材は全17問・47設問を64ページに収録し、公式解答例の文章は転載しません。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/hokkaido-university/graduate-school-of-economics-and-business/economics"
         }
       ]
     },
@@ -1091,6 +1210,15 @@
           "lastConfirmedAt": "2026-11-02",
           "note": "対象回の倫理学専門科目Ⅰは、各回とも自由論述1問と、10項目中3項目を選ぶ用語説明です。教材は選択対象を全て扱い、全4大問・22答案例を25ページに収録します。公式の出題意図と参考文献の議論を照合した独自答案で、大学の公式答案や採点基準ではありません。論述では理論の比較、具体例と反論への応答を説明し、用語も採用した思想家や文脈を明示します。原著全体ではなく大学の講義や研究論文に含まれる原典引用を参照した箇所は、その範囲を注記しています。対象科目の原題は両回とも全文を確認でき、他分野や専門科目Ⅱの一部非公開部分を本商品の資料不足とは扱いません。2025・2026年の各1月29日実施です。問題本文・引用文、哲学/宗教学のⅠ、文献読解Ⅱは非収録です。",
           "relatedProductPath": "/grad-schools/tsukuba-university/degree-program-in-humanities/specialized-subject-i-ethics"
+        },
+        {
+          "departmentName": "システム情報工学研究群 社会工学学位プログラム・サービス工学学位プログラム（博士前期課程）",
+          "url": "https://www.sk.tsukuba.ac.jp/PPS/ap/past.php",
+          "yearRange": "2024〜2026年度 8月・1-2月実施",
+          "officialAnswerAvailability": "partial",
+          "lastConfirmedAt": "2026-11-20",
+          "note": "社会工学・サービス工学学位プログラムの公式ページで、2024〜2026年度の8月実施・1-2月実施の専門科目を確認しました。一部の回は公式の解答例も公開されています。教材は数学、ミクロ経済学、都市・地域計画の全42問・168設問を166ページに収録し、公式解答例と結果が異なる設問は根拠を示して注記しています。問題本文・原図・公式解答例の文章は非収録です。",
+          "relatedProductPath": "/grad-schools/tsukuba-university/degree-programs-in-systems-and-information-engineering/social-and-service-engineering"
         }
       ]
     },
@@ -1138,6 +1266,24 @@
           "lastConfirmedAt": "2026-06-20",
           "note": "公式ページで、令和8年度博士前期課程の情報・知能工学専攻について問題・解答例・出題の意図PDFを掲載。販売PDFには問題本文・公式解答例を転載しない。",
           "relatedProductPath": "/grad-schools/toyohashi-university-of-technology/graduate-school-of-engineering/information-and-intelligence-engineering"
+        },
+        {
+          "departmentName": "工学研究科 電気・電子情報工学専攻（博士前期課程）",
+          "url": "https://www.tut.ac.jp/exam/entrance/past.html",
+          "yearRange": "令和8〜9年度（第1次募集・第2次募集ほか）",
+          "officialAnswerAvailability": "full",
+          "lastConfirmedAt": "2026-11-20",
+          "note": "公式ページで電気・電子情報工学専攻の基礎科目の問題・解答例PDFを確認しました。教材は微分積分、線形代数、複素関数の途中式と定理の成立条件を説明します。問題本文・公式解答例の文章は非収録です。",
+          "relatedProductPath": "/grad-schools/toyohashi-university-of-technology/graduate-school-of-engineering/electrical-and-electronic-information-engineering"
+        },
+        {
+          "departmentName": "工学研究科 機械工学専攻（博士前期課程）",
+          "url": "https://www.tut.ac.jp/exam/entrance/past.html",
+          "yearRange": "令和8〜9年度（第1次募集・第2次募集ほか）",
+          "officialAnswerAvailability": "full",
+          "lastConfirmedAt": "2026-11-20",
+          "note": "公式ページで機械工学専攻の基礎科目の問題・解答例PDFを確認しました。教材は常微分方程式、線形代数、複素関数、ラプラス変換・フーリエ級数の途中式と定理の成立条件を説明します。問題本文・公式解答例の文章は非収録です。",
+          "relatedProductPath": "/grad-schools/toyohashi-university-of-technology/graduate-school-of-engineering/mechanical-engineering"
         }
       ]
     },
@@ -1222,6 +1368,33 @@
           "lastConfirmedAt": "2026-10-16",
           "note": "数学専攻サイト「過去の入試問題」ページに2015〜2026年度のPDFを掲載。英語は非公開。生協のコピーサービスも利用可。",
           "relatedProductPath": "/grad-schools/kobe-university/graduate-school-of-science/mathematics"
+        },
+        {
+          "departmentName": "システム情報学研究科 博士課程前期課程（数学・専門科目）",
+          "url": "https://www.csi.kobe-u.ac.jp/exam/master_exam.html",
+          "yearRange": "2025〜2026年度（一般入試・第二期・第三期）",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-20",
+          "note": "研究科の公式ページで2025〜2026年度の数学と専門科目（制御工学・数理計画・コンピュータシステム・アルゴリズムとデータ構造）を確認しました。原題はスキャン画像のPDFです。教材は全28問・124設問を126ページに収録します。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/kobe-university/graduate-school-of-system-informatics/mathematics-and-specialized-subjects"
+        },
+        {
+          "departmentName": "理学研究科 化学専攻（博士課程前期課程）",
+          "url": "http://www.chem.sci.kobe-u.ac.jp/exam-info/master.html",
+          "yearRange": "2023〜2025年度",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-20",
+          "note": "化学専攻の公式ページで2023〜2025年度の専門科目「化学」の問題を確認しました。解答例は公開されていません。教材は全27問・95設問を97ページに収録します。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/kobe-university/graduate-school-of-science/chemistry"
+        },
+        {
+          "departmentName": "工学研究科 応用化学専攻（博士課程前期課程）",
+          "url": "http://www.cx.kobe-u.ac.jp/admiinfo.html",
+          "yearRange": "2024〜2026年度",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-23",
+          "note": "応用化学専攻の公式ページで2024〜2026年度の専門科目の問題を確認しました。解答例は公開されていません。教材は物理化学・物質化学・化学工学の全37問・82設問を128ページに収録します。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/kobe-university/graduate-school-of-engineering/applied-chemistry"
         }
       ]
     },
@@ -1589,6 +1762,15 @@
           "lastConfirmedAt": "2026-10-17",
           "note": "博士前期課程一般選抜の問題を過去3年分公開。数学コースは問題と解答例を年度別に掲載。2026年度の解答例は3ページで6大問の結果・略証・方針を含み、一部の証明は定義に基づくよう指示するだけで導出を省いている。特別選抜の問題および4年以上前の問題は非公開で、著作権の関係で一部掲載されていない問題あり。",
           "relatedProductPath": "/grad-schools/kanazawa-university/graduate-school-of-natural-science-and-technology/mathematical-and-physical-sciences-mathematics"
+        },
+        {
+          "departmentName": "人間社会環境研究科 人文学専攻（博士前期課程）心理学",
+          "url": "https://human-socio.w3.kanazawa-u.ac.jp/admissions/master/#kakomondai",
+          "yearRange": "2024〜2027年度 第1期・第2期募集",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-23",
+          "note": "人間社会環境研究科の公式ページで2024〜2027年度の心理学（公認心理師養成コース等）の問題を確認しました。解答例は公開されていません。教材は全32問・73設問を100ページに収録します。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/kanazawa-university/graduate-school-of-human-and-socio-environmental-studies/psychology"
         }
       ]
     },
@@ -1637,6 +1819,24 @@
           "officialAnswerAvailability": "partial",
           "lastConfirmedAt": "2026-10-16",
           "note": "専攻別の試験問題・解答例・出題意図と口述概要を公開。2023・2024年度実施分は公式一覧で非公開。出願者がない専攻などには問題の掲載がない。"
+        },
+        {
+          "departmentName": "工芸科学研究科 電子システム工学専攻（博士前期課程）",
+          "url": "https://www.kit.ac.jp/test_index/gs_news/past-q/",
+          "yearRange": "2024〜2026年度 第I期",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-20",
+          "note": "公式の過去問ページで2024〜2026年度第I期の専門科目を確認しました。教材は電磁気学、電気回路、電子回路の全9問・42設問を56ページに収録します。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/kyoto-institute-of-technology/graduate-school-of-science-and-technology/electronic-system-engineering"
+        },
+        {
+          "departmentName": "工芸科学研究科 機械物理学・機械設計学専攻（博士前期課程）",
+          "url": "https://www.kit.ac.jp/test_index/gs_news/past-q/",
+          "yearRange": "2024〜2026年度 第I期",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-20",
+          "note": "公式の過去問ページで2024〜2026年度第I期の数学・専門科目を確認しました。第II期・第III期には筆記試験の問題がありません。教材は線形代数、微分積分、材料力学、機械力学、熱力学の全33問・98設問を107ページに収録します。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/kyoto-institute-of-technology/graduate-school-of-science-and-technology/mechanophysics-and-mechanical-design"
         }
       ]
     },
@@ -1718,6 +1918,24 @@
           "lastConfirmedAt": "2026-09-06",
           "note": "機械工学・システムデザイン学科／電気電子物理工学科／環境社会デザイン学科の共通問題で、毎年 大問1 微分積分・大問2 線形代数・大問3 微分方程式の3題構成、選択制はなくすべて必答。答案は1問につき1枚で「解答が得られた経過がわかるように記入すること」と明記されており、途中式が採点対象になる。募集ページが直接リンクしているのは令和6〜8年度の3回分だが、令和3〜5年度のPDFも同じサーバー上で配信が続いており、あわせて6回分を参照できる。解答例・出題意図はいずれの年度も公表されていない。令和9年度入試は令和8年7月4日実施、出願は令和8年6月8日〜12日で、実施は例年7月上旬。",
           "relatedProductPath": "/grad-schools/saitama-university/faculty-of-engineering/mathematics"
+        },
+        {
+          "departmentName": "理工学研究科 数理電子情報専攻 情報工学プログラム（博士前期課程）",
+          "url": "http://www.ics.saitama-u.ac.jp/exam/in/admissions-prepare/",
+          "yearRange": "2024〜2026年度 第1次・第3次募集",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-20",
+          "note": "情報工学プログラムの公式ページで2024〜2026年度の専門基礎科目の問題PDFを確認しました。夏（第1次募集、8月実施）と冬（第3次募集、2月実施）の年2回です。教材は全24問・74設問を92ページに収録し、線形代数、微積分、確率・統計、数理論理学を扱います。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/saitama-university/graduate-school-of-science-and-engineering/information-engineering"
+        },
+        {
+          "departmentName": "理工学研究科 物質科学専攻 物理学プログラム（博士前期課程）",
+          "url": "http://phy.saitama-u.ac.jp/admission/#daigakuin",
+          "yearRange": "2024〜2026年度（夏季）",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-20",
+          "note": "物理学プログラムの公式ページで2024〜2026年度の物理学の問題を確認しました。冬季（第2次募集）は物理学プログラムでは実施されていません。教材は全14問・56設問を71ページに収録します。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/saitama-university/graduate-school-of-science-and-engineering/physics"
         }
       ]
     },
@@ -1775,8 +1993,12 @@
           "requestUrl": "https://www.komazawa-u.ac.jp/academics/graduate/consultation.html",
           "yearRange": "2026年度（9月・2月）",
           "officialAnswerAvailability": "partial",
-          "lastConfirmedAt": "2026-10-19",
-          "note": "対象は仏教学、人文科学、経済学、商学、法学、経営学、医療健康科学、グローバル・メディアの8研究科。人文科学は国文学・英米文学・地理学・歴史学・社会学・心理学から選べます。記述問題は出題意図だけの場合があり、すべての設問に解答例があるとは限りません。資料請求ページの専用フォームから申し込むと、自動返信メールで資料データを受け取れます。送付される過去問は過去1年分です。古い年度や著作権による非掲載部分は、大学院担当窓口で閲覧してください。"
+          "lastConfirmedAt": "2026-11-23",
+          "note": "対象は仏教学、人文科学、経済学、商学、法学、経営学、医療健康科学、グローバル・メディアの8研究科。人文科学は国文学・英米文学・地理学・歴史学・社会学・心理学から選べます。記述問題は出題意図だけの場合があり、すべての設問に解答例があるとは限りません。資料請求ページの専用フォームから申し込むと、自動返信メールで資料データを受け取れます。送付される過去問は過去1年分です。古い年度や著作権による非掲載部分は、大学院担当窓口で閲覧してください。",
+          "relatedProductPaths": [
+            "/grad-schools/komazawa-university/graduate-school-of-economics/economics",
+            "/grad-schools/komazawa-university/graduate-school-of-humanities/psychology"
+          ]
         }
       ]
     },
@@ -1848,6 +2070,51 @@
           "relatedProductPaths": [
             "/grad-schools/sokendai/graduate-institute-for-advanced-studies/astronomical-science"
           ]
+        },
+        {
+          "departmentName": "先端学術院 先端学術専攻 統計科学コース（統計数理研究所）",
+          "url": "https://www.ism.ac.jp/senkou/admission/kakomon.html",
+          "yearRange": "2022〜2027年度入学",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-20",
+          "note": "統計数理研究所の公式ページで2022〜2027年度入学の筆記試験「数学・統計科学」の問題を確認しました。教材は全24問・80設問を101ページに収録し、線形代数、微分積分・解析学、確率論、数理統計学を扱います。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/sokendai/graduate-institute-for-advanced-studies/statistical-science"
+        },
+        {
+          "departmentName": "先端学術院 先端学術専攻 分子科学コース（分子科学研究所）物理学",
+          "url": "https://www.ims.ac.jp/education/pastproblem5y.html",
+          "yearRange": "2023〜2026年度入学（第1回・第2回）",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-20",
+          "note": "分子科学研究所の公式ページで2023〜2026年度入学の筆記試験の問題を確認しました。教材は物理学A・物理学Bの全17問・97設問を81ページに収録し、力学、電磁気学、量子力学、統計力学を扱います。化学の科目は含みません。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/sokendai/graduate-institute-for-advanced-studies/molecular-science-physics"
+        },
+        {
+          "departmentName": "先端学術院 先端学術専攻 素粒子原子核コース・加速器科学コース（高エネルギー加速器研究機構）",
+          "url": "https://www.kek.jp/ja/education/graduate/sokendai/admission",
+          "yearRange": "2022〜2027年度入学",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-20",
+          "note": "KEKの公式ページで2022〜2027年度入学の筆記試験（数学・専門科目）の問題を確認しました。教材は全57問・285設問を238ページに収録します。英語は含みません。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/sokendai/graduate-institute-for-advanced-studies/high-energy-accelerator-science"
+        },
+        {
+          "departmentName": "先端学術院 先端学術専攻 宇宙科学コース（宇宙科学研究所）",
+          "url": "https://www.isas.jaxa.jp/sokendai/admissions/exam/past/",
+          "yearRange": "2020〜2025年度入学",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-20",
+          "note": "宇宙科学研究所の公式ページで2020〜2025年度入学の筆記試験（数学・物理学）を確認しました。2024年度入学の数学は公式に公開されていません。教材は全22問・121設問を106ページに収録します。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/sokendai/graduate-institute-for-advanced-studies/space-and-astronautical-science"
+        },
+        {
+          "departmentName": "先端学術院 先端学術専攻 分子科学コース（分子科学研究所）化学",
+          "url": "https://www.ims.ac.jp/education/pastproblem5y.html",
+          "yearRange": "2024〜2027年度入学（第1回・第2回）",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-23",
+          "note": "分子科学研究所の公式ページで筆記試験の問題を確認しました。教材は物理化学・有機化学・無機化学の全29問・149設問を148ページに収録します。物理学の科目は別の教材です。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/sokendai/graduate-institute-for-advanced-studies/molecular-science-chemistry"
         }
       ]
     },
@@ -2011,6 +2278,202 @@
           "lastConfirmedAt": "2026-11-02",
           "note": "2026年度入学の9月入試は2025年9月10日、2月入試は2026年2月15日の実施です。公式問題の専門試験はミクロ・マクロ・統計学/計量経済学の計6問から4問選択で、ミクロの2問だけで答題数は満たせません。本教材は両回のミクロ全4大問18設問を22ページに収録し、他科目は含みません。公式解答例は画像埋込みの箇所も含めて照合しました。2月問題1の超過需要は需要から初期保有を引く定義を採り、公式例の反対符号は超過供給として区別します。パレート改善も両者の厳密改善と、全員の弱改善かつ一人以上の厳密改善とを分け、境界を説明します。純粋交換の均衡と効率性、数量競争と関税、需要・弾力性・所得補償、価格差別と余剰が対象です。問題本文・原図・公式解答例の文章は非収録です。 現行2027年度一般入試は書類審査とZoom口述による方式です。最新の募集要項を別途確認してください。",
           "relatedProductPath": "/grad-schools/sophia-university/graduate-school-of-economics/microeconomics"
+        }
+      ]
+    },
+    {
+      "slug": "keio-university",
+      "fullName": "慶應義塾大学",
+      "shortName": "慶應",
+      "updatedAt": "2026-11-20",
+      "searchTitle": "慶應義塾大学 商学研究科の院試過去問｜会計学の公式問題と解答解説",
+      "searchDescription": "慶應義塾大学大学院 商学研究科の修士課程一般入試の会計学について、公式の過去問の入手先と、2024〜2026年度3回分の解答・解説PDFの収録範囲を案内します。",
+      "intro": "慶應義塾大学は大学院の過去の入試問題を公式サイトで研究科別に公開しています。商学研究科の修士課程一般入試では、会計学が専門科目の一つです。このページでは、2024〜2026年度の3回分の会計学を対象にした独自の解答・解説集を案内します。財務会計の公準や資産除去債務、のれん、外貨建取引と為替予約、原価計算、CVP分析、振替価格、標準原価計算などを、仕訳と計算の過程、論述の根拠まで示しています。2026年度は公式の解答例も公開されており、教材の答案と照合しています。原問題と公式解答の文章は教材に含みません。",
+      "sources": [
+        {
+          "departmentName": "商学研究科 修士課程 一般入試 会計学",
+          "url": "https://www.keio.ac.jp/ja/admissions/grad/master/past-exams/",
+          "yearRange": "2024〜2026年度（一般入試）",
+          "officialAnswerAvailability": "partial",
+          "lastConfirmedAt": "2026-11-20",
+          "note": "公式一覧で2024〜2026年度の一般入試の問題を確認し、2026年度は解答例も公開されています。教材は会計学の全12問・32設問を41ページに収録し、英語と他の専門科目は含みません。問題本文・原図・公式解答例の文章は非収録です。",
+          "relatedProductPath": "/grad-schools/keio-university/graduate-school-of-business-and-commerce/accounting"
+        }
+      ]
+    },
+    {
+      "slug": "doshisha-university",
+      "fullName": "同志社大学",
+      "shortName": "同志社",
+      "updatedAt": "2026-11-20",
+      "searchTitle": "同志社大学 経済学研究科の院試過去問｜ミクロ経済学の公式問題と解答解説",
+      "searchDescription": "同志社大学大学院 経済学研究科の博士課程（前期課程）一般入試のミクロ経済学について、公式の過去問の入手先と、2024〜2026年度の秋期・春期6回分の解答・解説PDFを案内します。",
+      "intro": "同志社大学経済学部は、大学院経済学研究科の博士課程（前期課程）入試の過去問題を公式サイトで公開しています。一般入試の専門科目方式では、ミクロ経済学、マクロ経済学、経済政策、政治経済学、経済史、計量経済学・統計学の6科目から2科目を選びます。このページでは、2024〜2026年度の秋期・春期6回分のミクロ経済学を対象にした独自の解答・解説集を案内します。消費者理論とスルツキー分解、厚生経済学の基本定理、独占と寡占、ゲーム理論の混合均衡と部分ゲーム完全均衡を、条件と計算の過程から説明しています。公式の解答例は確認できず、教材の答案を公式解答として扱わないでください。原問題の文章は教材に含みません。",
+      "sources": [
+        {
+          "departmentName": "経済学研究科 博士課程（前期課程）一般入試 ミクロ経済学",
+          "url": "https://www.econ.doshisha.ac.jp/econ/examination/past_test/graduate.html",
+          "yearRange": "2024〜2026年度 秋期・春期",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-20",
+          "note": "公式一覧で2024〜2026年度の博士課程前期の問題PDFを確認しました。2026年度は全学の入試過去問ページにも掲載されています。教材はミクロ経済学の全24問・52設問を67ページに収録し、英語と他の専門科目は含みません。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/doshisha-university/graduate-school-of-economics/microeconomics"
+        }
+      ]
+    },
+    {
+      "slug": "nara-university",
+      "fullName": "奈良大学",
+      "shortName": "奈良大",
+      "updatedAt": "2026-11-20",
+      "searchTitle": "奈良大学 社会学研究科 臨床心理学コースの院試過去問｜専門科目の解答解説",
+      "searchDescription": "奈良大学大学院 社会学研究科 臨床心理学コースの専門科目（臨床心理学）について、公式の過去問の入手先と、2025〜2026年度の春季・秋季4回分の解答・解説PDFを案内します。",
+      "intro": "奈良大学は大学院入試の過去問題を公式サイトで公開しています。社会学研究科 社会学専攻 臨床心理学コースの専門科目（臨床心理学）は、心理支援の基礎、事例理解、基礎概念の3題で構成されます。このページでは、2025〜2026年度の春季・秋季4回分を対象にした独自の解答・解説集を案内します。多職種連携や心理検査の選び方、転移や外傷後の反応の理解、統計的検定や発達の概念を、論述の組み立てと根拠を示して解説しています。公式の解答例に補足が必要な箇所は、教材の注意書きと解説で区別しています。原問題・事例の文章は教材に含みません。",
+      "sources": [
+        {
+          "departmentName": "社会学研究科 社会学専攻 臨床心理学コース 専門科目（臨床心理学）",
+          "url": "https://www.nara-u.ac.jp/about/nyushi/",
+          "yearRange": "2025〜2026年度 春季・秋季",
+          "officialAnswerAvailability": "partial",
+          "lastConfirmedAt": "2026-11-20",
+          "note": "公式ページで2025〜2026年度の春季・秋季の問題を確認しました。教材は全12大問38小問を45ページに収録します。サイト情報の無断転載が制限されているため、問題本文・事例・原図・公式解答の文章は非収録です。",
+          "relatedProductPath": "/grad-schools/nara-university/graduate-school-of-sociology/clinical-psychology-specialty"
+        }
+      ]
+    },
+    {
+      "slug": "future-university-hakodate",
+      "fullName": "公立はこだて未来大学",
+      "shortName": "はこだて未来大",
+      "updatedAt": "2026-11-20",
+      "searchTitle": "公立はこだて未来大学 システム情報科学研究科の院試過去問｜専門科目の解答解説",
+      "searchDescription": "公立はこだて未来大学大学院 システム情報科学研究科の専門科目について、公式の過去問の入手先と、2024〜2027年度のA日程・B日程6回分の解答・解説PDFを案内します。",
+      "intro": "公立はこだて未来大学は、大学院システム情報科学研究科の入試問題を公式サイトで公開しています。博士（前期）課程の専門科目はA日程（8月実施）とB日程（2月実施）があり、B日程は志望する領域の科目だけが出題されます。このページでは、2024〜2027年度の6回分を対象にした独自の解答・解説集を案内します。基礎数学、情報数学、応用数学、アルゴリズムとデータ構造、データベース工学、人工知能、情報デザイン、認知心理学を、定義と手順、計算の過程から説明しています。一部の回は公式の解答例も公開されています。原問題と公式解答の文章は教材に含みません。",
+      "sources": [
+        {
+          "departmentName": "システム情報科学研究科 博士（前期）課程 専門科目",
+          "url": "https://www.fun.ac.jp/past-graduate-school-exam",
+          "yearRange": "2024〜2027年度 A日程・B日程",
+          "officialAnswerAvailability": "partial",
+          "lastConfirmedAt": "2026-11-20",
+          "note": "公式ページで2024年度B日程〜2027年度A日程の問題PDFを確認しました。2027年度A日程・2026年度A・B日程は解答例も公開されています。教材は全40問・122設問を124ページに収録します。著作権のため黒塗りされた資料に依存する設問は、限定事項を明記して解説しています。問題本文・原図・公式解答例の文章は非収録です。",
+          "relatedProductPath": "/grad-schools/future-university-hakodate/graduate-school-of-systems-information-science/specialized-subjects"
+        }
+      ]
+    },
+    {
+      "slug": "iwate-prefectural-university",
+      "fullName": "岩手県立大学",
+      "shortName": "岩手県立大",
+      "updatedAt": "2026-11-20",
+      "searchTitle": "岩手県立大学 ソフトウェア情報学研究科の院試過去問｜数学・専門科目の解答解説",
+      "searchDescription": "岩手県立大学大学院 ソフトウェア情報学研究科の博士前期課程の数学・専門科目について、公式の過去問の入手先と、2024〜2026年度5回分の解答・解説PDFを案内します。",
+      "intro": "岩手県立大学は、大学院ソフトウェア情報学研究科の入試問題と解答例を公式サイトで公開しています。博士前期課程の筆記試験は数学と専門科目で、第1次・第2次募集があります。このページでは、2024〜2026年度の5回分を対象にした独自の解答・解説集を案内します。離散数学とグラフ理論、線形代数、微分積分、確率・統計、アルゴリズムとデータ構造を、定理の成立条件と計算の過程から説明しています。2026年度第2次募集は志願者がなく実施されていません。英語と原問題の文章は教材に含みません。",
+      "sources": [
+        {
+          "departmentName": "ソフトウェア情報学研究科 博士前期課程 数学・専門科目",
+          "url": "https://www.iwate-pu.ac.jp/admission/information/graduate-school/past/software",
+          "yearRange": "2024〜2026年度 第1次・第2次募集",
+          "officialAnswerAvailability": "full",
+          "lastConfirmedAt": "2026-11-20",
+          "note": "公式ページで2024〜2026年度の博士前期課程の問題・解答例を確認しました。教材は数学・専門科目の全25問・78設問を79ページに収録します。英語、問題本文・原図・公式解答例の文章は非収録です。",
+          "relatedProductPath": "/grad-schools/iwate-prefectural-university/graduate-school-of-software-and-information-science/mathematics-and-specialized-subjects"
+        }
+      ]
+    },
+    {
+      "slug": "university-of-hyogo",
+      "fullName": "兵庫県立大学",
+      "shortName": "兵庫県立大",
+      "updatedAt": "2026-11-20",
+      "searchTitle": "兵庫県立大学 理学研究科 物質科学専攻の院試過去問｜専門科目の解答解説",
+      "searchDescription": "兵庫県立大学大学院 理学研究科 物質科学専攻の博士前期課程の専門科目について、公式の過去問の入手先と、2021〜2026年度6回分の解答・解説PDFを案内します。",
+      "intro": "兵庫県立大学は、大学院理学研究科の入試問題を公式サイトで公開しており、2025・2026年度は解答例も公開しています。物質科学専攻の博士前期課程の専門科目は、数学・物理・化学（2024年度からは情報も）の大問から3問を選んで解く形式です。このページでは、2021〜2026年度の6回分を対象にした独自の解答・解説集を案内します。線形代数、群論、電磁気学、量子力学、統計力学、量子化学、無機・有機化学などを、使う定義と成立条件、導出と計算の過程から説明しています。原問題の文章と公式解答例の文章は教材に含みません。",
+      "sources": [
+        {
+          "departmentName": "理学研究科 物質科学専攻 博士前期課程 専門科目",
+          "url": "https://www.sci.u-hyogo.ac.jp/entrance/exam/kakom.html",
+          "yearRange": "2021〜2026年度",
+          "officialAnswerAvailability": "partial",
+          "lastConfirmedAt": "2026-11-20",
+          "note": "理学研究科の公式ページで2021〜2026年度の専門科目の問題を確認しました。解答例は2025・2026年度だけが公開されています。教材は全59問・288設問を260ページに収録します。問題本文・原図・公式解答例の文章は非収録です。",
+          "relatedProductPath": "/grad-schools/university-of-hyogo/graduate-school-of-science/material-science"
+        }
+      ]
+    },
+    {
+      "slug": "ochanomizu-university",
+      "fullName": "お茶の水女子大学",
+      "shortName": "お茶の水女子大",
+      "updatedAt": "2026-11-23",
+      "searchTitle": "お茶の水女子大学 人間文化創成科学研究科 数学コースの院試過去問｜数学の解答解説",
+      "searchDescription": "お茶の水女子大学大学院 人間文化創成科学研究科 理学専攻 数学コースの数学について、公式の過去問の入手先と、2024〜2026年度8月実施の3回分の解答・解説PDFを案内します。",
+      "intro": "お茶の水女子大学は、大学院入試の過去問題を公式サイトで公開しています。人間文化創成科学研究科 理学専攻 数学コースの博士前期課程の数学は、微分積分と線形代数の2問です。このページでは、2024〜2026年度の8月実施3回分を対象にした独自の解答・解説集を案内します。2変数関数の極値や重積分、級数の収束、直交射影や対角化を、定理の成立条件と計算の過程から説明しています。原問題の文章は教材に含みません。",
+      "sources": [
+        {
+          "departmentName": "人間文化創成科学研究科 理学専攻 数学コース（博士前期課程）",
+          "url": "https://www.ao.ocha.ac.jp/past_test/index.html",
+          "yearRange": "2024〜2026年度（8月実施）",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-23",
+          "note": "公式ページで2024〜2026年度8月実施の数学の問題を確認しました。各回とも微分積分と線形代数の2問で、2024年度は級数の収束と全微分可能性・べき零行列、2025年度は極座標による重積分・行列のべき乗と一般逆行列、2026年度は2変数関数の極値と積分評価・直交射影とユニタリ対角化が出ています。解答例は掲載されていません。教材は全6問・27設問を37ページに収録します。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/ochanomizu-university/graduate-school-of-humanities-and-sciences/mathematics"
+        },
+        {
+          "departmentName": "人間文化創成科学研究科 理学専攻 物理科学コース（博士前期課程）",
+          "url": "https://www.ao.ocha.ac.jp/past_test/index.html",
+          "yearRange": "2024〜2026年度（8月期・2月期）",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-23",
+          "note": "公式ページで2024〜2026年度の8月期・2月期の物理学の問題を確認しました。各回は力学・電磁気学・物理数学・量子力学・熱統計力学の5問です。解答例は掲載されていません。教材は全30問・155設問を139ページに収録します。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/ochanomizu-university/graduate-school-of-humanities-and-sciences/physics"
+        },
+        {
+          "departmentName": "人間文化創成科学研究科 理学専攻 化学・生物化学コース（博士前期課程）",
+          "url": "https://www.ao.ocha.ac.jp/past_test/index.html",
+          "yearRange": "2024〜2026年度（8月期）",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-23",
+          "note": "公式ページで2024〜2026年度8月期の化学・生物化学の問題を確認しました。各回は物理化学・無機化学・有機化学・生物化学・分析化学の5問です。解答例は掲載されていません。教材は全15問・101設問を113ページに収録します。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/ochanomizu-university/graduate-school-of-humanities-and-sciences/chemistry-and-biochemistry"
+        },
+        {
+          "departmentName": "人間文化創成科学研究科 理学専攻 情報科学コース（博士前期課程）",
+          "url": "https://www.ao.ocha.ac.jp/past_test/index.html",
+          "yearRange": "2024〜2026年度（8月期・2月期）",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-23",
+          "note": "公式ページで2024〜2026年度の8月期・2月期の数学基礎・情報基礎の問題を確認しました。解答例は掲載されていません。教材は全24問・111設問を101ページに収録します。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/ochanomizu-university/graduate-school-of-humanities-and-sciences/computer-science"
+        },
+        {
+          "departmentName": "人間文化創成科学研究科 人間発達科学専攻 心理学・発達臨床心理学コース（博士前期課程）",
+          "url": "https://www.ao.ocha.ac.jp/past_test/index.html",
+          "yearRange": "2024〜2026年度（2月期）",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-23",
+          "note": "公式ページで2024〜2026年度2月期の心理学・発達臨床心理学の専門科目の問題を確認しました。解答例は掲載されていません。教材は全22問・88設問を98ページに収録します。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/ochanomizu-university/graduate-school-of-humanities-and-sciences/psychology-and-clinical-psychology"
+        }
+      ]
+    },
+    {
+      "slug": "yamanashi-university",
+      "fullName": "山梨大学",
+      "shortName": "山梨大",
+      "updatedAt": "2026-11-24",
+      "searchTitle": "山梨大学 医工農学総合教育部 機械工学コースの院試過去問｜数学の解答解説",
+      "searchDescription": "山梨大学大学院 医工農学総合教育部 工学専攻 機械工学コースの専門科目（数学）について、公式の過去問の入手先と、2024〜2026年度の前期募集・後期募集6回分の解答・解説PDFを案内します。",
+      "intro": "山梨大学は、大学院入試の過去問題を公式サイトで公開しています。医工農学総合教育部 修士課程 工学専攻 機械工学コースの専門科目には数学があります。このページでは、2024〜2026年度の前期募集・後期募集の6回分を対象にした独自の解答・解説集を案内します。微分積分、微分方程式、線形代数などを、使う定理と計算の過程から説明しています。原問題の文章は教材に含みません。",
+      "sources": [
+        {
+          "departmentName": "医工農学総合教育部 工学専攻 機械工学コース（修士課程）",
+          "url": "https://www.yamanashi.ac.jp/admission/297",
+          "yearRange": "2024〜2026年度（前期募集・後期募集）",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-23",
+          "note": "公式ページで2024〜2026年度の前期募集・後期募集の専門科目（数学）の問題を確認しました。解答例は掲載されていません。教材は全22問・37設問を64ページに収録します。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/yamanashi-university/integrated-graduate-school-of-medicine-engineering-and-agricultural-sciences/mechanical-engineering-mathematics"
         }
       ]
     }
