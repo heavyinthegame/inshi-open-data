@@ -147,7 +147,7 @@
         2025,
         2024
       ],
-      "taggedProblemCount": 13,
+      "taggedProblemCount": 11,
       "themes": [
         {
           "slug": "computational-complexity",
@@ -175,11 +175,6 @@
           "count": 1
         },
         {
-          "slug": "information-entropy",
-          "label": "情報エントロピー",
-          "count": 1
-        },
-        {
           "slug": "vector-space-basis",
           "label": "線形空間・基底",
           "count": 1
@@ -187,11 +182,6 @@
         {
           "slug": "wave-function",
           "label": "波動関数",
-          "count": 1
-        },
-        {
-          "slug": "coding-theory",
-          "label": "符号理論",
           "count": 1
         }
       ],
@@ -215,7 +205,7 @@
         2025,
         2024
       ],
-      "taggedProblemCount": 39,
+      "taggedProblemCount": 38,
       "themes": [
         {
           "slug": "lagrangian-mechanics",
@@ -303,11 +293,6 @@
           "count": 1
         },
         {
-          "slug": "diffusion-equation",
-          "label": "拡散方程式",
-          "count": 1
-        },
-        {
           "slug": "boundary-layer",
           "label": "境界層",
           "count": 1
@@ -364,7 +349,7 @@
         2022,
         2021
       ],
-      "taggedProblemCount": 58,
+      "taggedProblemCount": 57,
       "themes": [
         {
           "slug": "eigenvalue-eigenvector",
@@ -437,11 +422,6 @@
           "count": 1
         },
         {
-          "slug": "bayes-estimation",
-          "label": "ベイズ推定",
-          "count": 1
-        },
-        {
           "slug": "beta-gamma-function",
           "label": "ベータ関数・ガンマ関数",
           "count": 1
@@ -496,7 +476,7 @@
         2022,
         2021
       ],
-      "taggedProblemCount": 23,
+      "taggedProblemCount": 14,
       "themes": [
         {
           "slug": "computational-complexity",
@@ -504,23 +484,8 @@
           "count": 3
         },
         {
-          "slug": "np-completeness",
-          "label": "NP完全性",
-          "count": 2
-        },
-        {
           "slug": "sorting-algorithms",
           "label": "ソートアルゴリズム",
-          "count": 2
-        },
-        {
-          "slug": "neural-networks",
-          "label": "ニューラルネットワーク",
-          "count": 2
-        },
-        {
-          "slug": "bayes-estimation",
-          "label": "ベイズ推定",
           "count": 2
         },
         {
@@ -539,16 +504,6 @@
           "count": 1
         },
         {
-          "slug": "hashing",
-          "label": "ハッシュ法",
-          "count": 1
-        },
-        {
-          "slug": "machine-learning-basics",
-          "label": "機械学習の基礎",
-          "count": 1
-        },
-        {
           "slug": "eigenvalue-eigenvector",
           "label": "固有値・固有ベクトル",
           "count": 1
@@ -561,11 +516,6 @@
         {
           "slug": "sampling-theorem",
           "label": "標本化定理",
-          "count": 1
-        },
-        {
-          "slug": "coding-theory",
-          "label": "符号理論",
           "count": 1
         },
         {
@@ -603,7 +553,7 @@
         2022,
         2021
       ],
-      "taggedProblemCount": 32,
+      "taggedProblemCount": 30,
       "themes": [
         {
           "slug": "graph-theory",
@@ -629,11 +579,6 @@
           "slug": "transfer-function",
           "label": "伝達関数",
           "count": 3
-        },
-        {
-          "slug": "graph-search",
-          "label": "グラフ探索",
-          "count": 2
         },
         {
           "slug": "partition-function",
@@ -807,7 +752,7 @@
         2022,
         2021
       ],
-      "taggedProblemCount": 32,
+      "taggedProblemCount": 25,
       "themes": [
         {
           "slug": "fourier-transform",
@@ -830,11 +775,6 @@
           "count": 2
         },
         {
-          "slug": "neural-networks",
-          "label": "ニューラルネットワーク",
-          "count": 2
-        },
-        {
           "slug": "lagrange-multiplier",
           "label": "ラグランジュの未定乗数法",
           "count": 2
@@ -850,11 +790,6 @@
           "count": 2
         },
         {
-          "slug": "np-completeness",
-          "label": "NP完全性",
-          "count": 1
-        },
-        {
           "slug": "sorting-algorithms",
           "label": "ソートアルゴリズム",
           "count": 1
@@ -865,28 +800,8 @@
           "count": 1
         },
         {
-          "slug": "hashing",
-          "label": "ハッシュ法",
-          "count": 1
-        },
-        {
-          "slug": "bayes-estimation",
-          "label": "ベイズ推定",
-          "count": 1
-        },
-        {
-          "slug": "machine-learning-basics",
-          "label": "機械学習の基礎",
-          "count": 1
-        },
-        {
           "slug": "multiple-integral-polar",
           "label": "重積分と極座標",
-          "count": 1
-        },
-        {
-          "slug": "information-entropy",
-          "label": "情報エントロピー",
           "count": 1
         },
         {
@@ -934,7 +849,7 @@
         2022,
         2021
       ],
-      "taggedProblemCount": 51,
+      "taggedProblemCount": 46,
       "themes": [
         {
           "slug": "fourier-transform",
@@ -967,11 +882,6 @@
           "count": 3
         },
         {
-          "slug": "information-entropy",
-          "label": "情報エントロピー",
-          "count": 3
-        },
-        {
           "slug": "graph-theory",
           "label": "グラフ理論",
           "count": 2
@@ -999,11 +909,6 @@
         {
           "slug": "electromagnetic-wave",
           "label": "電磁波",
-          "count": 2
-        },
-        {
-          "slug": "coding-theory",
-          "label": "符号理論",
           "count": 2
         },
         {
@@ -1138,7 +1043,7 @@
         2023,
         2022
       ],
-      "taggedProblemCount": 24,
+      "taggedProblemCount": 23,
       "themes": [
         {
           "slug": "eigenvalue-eigenvector",
@@ -1159,11 +1064,6 @@
           "slug": "phase-diagram",
           "label": "状態図・相変態",
           "count": 2
-        },
-        {
-          "slug": "xrd",
-          "label": "X線回折",
-          "count": 1
         },
         {
           "slug": "fourier-series",
@@ -1253,7 +1153,7 @@
         2022,
         2021
       ],
-      "taggedProblemCount": 83,
+      "taggedProblemCount": 82,
       "themes": [
         {
           "slug": "eigenvalue-eigenvector",
@@ -1358,11 +1258,6 @@
         {
           "slug": "stress-strain",
           "label": "応力・ひずみ",
-          "count": 1
-        },
-        {
-          "slug": "diffraction-interference",
-          "label": "回折・干渉",
           "count": 1
         },
         {
@@ -1842,7 +1737,7 @@
         2023,
         2022
       ],
-      "taggedProblemCount": 12,
+      "taggedProblemCount": 11,
       "themes": [
         {
           "slug": "residue-theorem",
@@ -1863,11 +1758,6 @@
           "slug": "vector-space-basis",
           "label": "線形空間・基底",
           "count": 2
-        },
-        {
-          "slug": "bayes-estimation",
-          "label": "ベイズ推定",
-          "count": 1
         },
         {
           "slug": "positive-definite-matrix",
@@ -2333,7 +2223,7 @@
         2022,
         2020
       ],
-      "taggedProblemCount": 79,
+      "taggedProblemCount": 78,
       "themes": [
         {
           "slug": "eigenvalue-eigenvector",
@@ -2463,11 +2353,6 @@
         {
           "slug": "quadratic-form",
           "label": "二次形式",
-          "count": 1
-        },
-        {
-          "slug": "differential-equation-series-solution",
-          "label": "微分方程式の級数解法",
           "count": 1
         }
       ],
@@ -2889,7 +2774,7 @@
         2026,
         2025
       ],
-      "taggedProblemCount": 13,
+      "taggedProblemCount": 12,
       "themes": [
         {
           "slug": "crystal-structure",
@@ -2914,11 +2799,6 @@
         {
           "slug": "rc-circuit-transient",
           "label": "RC回路の過渡応答",
-          "count": 1
-        },
-        {
-          "slug": "band-theory",
-          "label": "バンド理論",
           "count": 1
         },
         {
@@ -3118,7 +2998,7 @@
         2020,
         2019
       ],
-      "taggedProblemCount": 28,
+      "taggedProblemCount": 24,
       "themes": [
         {
           "slug": "dynamic-programming",
@@ -3141,11 +3021,6 @@
           "count": 3
         },
         {
-          "slug": "machine-learning-basics",
-          "label": "機械学習の基礎",
-          "count": 2
-        },
-        {
           "slug": "maximum-likelihood-estimation",
           "label": "最尤推定",
           "count": 2
@@ -3156,18 +3031,8 @@
           "count": 2
         },
         {
-          "slug": "graph-search",
-          "label": "グラフ探索",
-          "count": 1
-        },
-        {
           "slug": "taylor-expansion",
           "label": "テイラー展開",
-          "count": 1
-        },
-        {
-          "slug": "neural-networks",
-          "label": "ニューラルネットワーク",
           "count": 1
         },
         {
@@ -3281,7 +3146,7 @@
         2022,
         2021
       ],
-      "taggedProblemCount": 49,
+      "taggedProblemCount": 48,
       "themes": [
         {
           "slug": "group-ring-theory",
@@ -3376,11 +3241,6 @@
         {
           "slug": "wave-function",
           "label": "波動関数",
-          "count": 1
-        },
-        {
-          "slug": "coding-theory",
-          "label": "符号理論",
           "count": 1
         },
         {
@@ -3783,7 +3643,7 @@
         2022,
         2021
       ],
-      "taggedProblemCount": 35,
+      "taggedProblemCount": 34,
       "themes": [
         {
           "slug": "lagrangian-mechanics",
@@ -3868,11 +3728,6 @@
         {
           "slug": "quadratic-form",
           "label": "二次形式",
-          "count": 1
-        },
-        {
-          "slug": "differential-equation-series-solution",
-          "label": "微分方程式の級数解法",
           "count": 1
         },
         {
@@ -4584,7 +4439,7 @@
         2022,
         2021
       ],
-      "taggedProblemCount": 54,
+      "taggedProblemCount": 47,
       "themes": [
         {
           "slug": "residue-theorem",
@@ -4594,11 +4449,6 @@
         {
           "slug": "fourier-transform",
           "label": "フーリエ変換",
-          "count": 4
-        },
-        {
-          "slug": "diffraction-interference",
-          "label": "回折・干渉",
           "count": 4
         },
         {
@@ -4625,11 +4475,6 @@
           "slug": "dynamic-programming",
           "label": "動的計画法",
           "count": 3
-        },
-        {
-          "slug": "graph-search",
-          "label": "グラフ探索",
-          "count": 2
         },
         {
           "slug": "eigenvalue-eigenvector",
@@ -4674,11 +4519,6 @@
         {
           "slug": "taylor-expansion",
           "label": "テイラー展開",
-          "count": 1
-        },
-        {
-          "slug": "hashing",
-          "label": "ハッシュ法",
           "count": 1
         },
         {
@@ -5057,7 +4897,7 @@
         2026,
         2025
       ],
-      "taggedProblemCount": 47,
+      "taggedProblemCount": 46,
       "themes": [
         {
           "slug": "eigenvalue-eigenvector",
@@ -5152,11 +4992,6 @@
         {
           "slug": "potential-well",
           "label": "井戸型ポテンシャル",
-          "count": 1
-        },
-        {
-          "slug": "diffraction-interference",
-          "label": "回折・干渉",
           "count": 1
         },
         {
@@ -5275,7 +5110,7 @@
         2021,
         2020
       ],
-      "taggedProblemCount": 124,
+      "taggedProblemCount": 119,
       "themes": [
         {
           "slug": "transfer-function",
@@ -5338,11 +5173,6 @@
           "count": 4
         },
         {
-          "slug": "z-transform",
-          "label": "Z変換",
-          "count": 4
-        },
-        {
           "slug": "carnot-cycle",
           "label": "カルノーサイクル",
           "count": 4
@@ -5390,11 +5220,6 @@
         {
           "slug": "fourier-series",
           "label": "フーリエ級数",
-          "count": 1
-        },
-        {
-          "slug": "mohr-circle",
-          "label": "モールの応力円",
           "count": 1
         },
         {
@@ -5489,7 +5314,7 @@
         2023,
         2022
       ],
-      "taggedProblemCount": 32,
+      "taggedProblemCount": 30,
       "themes": [
         {
           "slug": "op-amp",
@@ -5505,11 +5330,6 @@
           "slug": "electromagnetic-wave",
           "label": "電磁波",
           "count": 3
-        },
-        {
-          "slug": "diffraction-interference",
-          "label": "回折・干渉",
-          "count": 2
         },
         {
           "slug": "eigenvalue-eigenvector",
@@ -5812,7 +5632,7 @@
         2022,
         2021
       ],
-      "taggedProblemCount": 33,
+      "taggedProblemCount": 30,
       "themes": [
         {
           "slug": "eigenvalue-eigenvector",
@@ -5875,16 +5695,6 @@
           "count": 1
         },
         {
-          "slug": "bayes-estimation",
-          "label": "ベイズ推定",
-          "count": 1
-        },
-        {
-          "slug": "diffusion-equation",
-          "label": "拡散方程式",
-          "count": 1
-        },
-        {
           "slug": "natural-frequency",
           "label": "固有振動数と振動系",
           "count": 1
@@ -5892,11 +5702,6 @@
         {
           "slug": "vector-space-basis",
           "label": "線形空間・基底",
-          "count": 1
-        },
-        {
-          "slug": "differential-equation-series-solution",
-          "label": "微分方程式の級数解法",
           "count": 1
         }
       ],
@@ -5932,7 +5737,7 @@
         2022,
         2021
       ],
-      "taggedProblemCount": 29,
+      "taggedProblemCount": 28,
       "themes": [
         {
           "slug": "beam-bending",
@@ -5983,11 +5788,6 @@
           "slug": "fourier-transform",
           "label": "フーリエ変換",
           "count": 1
-        },
-        {
-          "slug": "mohr-circle",
-          "label": "モールの応力円",
-          "count": 1
         }
       ],
       "hubUrl": "https://inshihub.com/grad-schools/institute-of-science-tokyo/school-of-engineering",
@@ -6023,7 +5823,7 @@
         2022,
         2020
       ],
-      "taggedProblemCount": 33,
+      "taggedProblemCount": 30,
       "themes": [
         {
           "slug": "eigenvalue-eigenvector",
@@ -6051,11 +5851,6 @@
           "count": 2
         },
         {
-          "slug": "coding-theory",
-          "label": "符号理論",
-          "count": 2
-        },
-        {
           "slug": "rc-circuit-transient",
           "label": "RC回路の過渡応答",
           "count": 1
@@ -6068,11 +5863,6 @@
         {
           "slug": "graph-theory",
           "label": "グラフ理論",
-          "count": 1
-        },
-        {
-          "slug": "neural-networks",
-          "label": "ニューラルネットワーク",
           "count": 1
         },
         {
@@ -6154,7 +5944,7 @@
         2021,
         2019
       ],
-      "taggedProblemCount": 31,
+      "taggedProblemCount": 30,
       "themes": [
         {
           "slug": "electrostatics",
@@ -6247,11 +6037,6 @@
           "count": 1
         },
         {
-          "slug": "differential-equation-series-solution",
-          "label": "微分方程式の級数解法",
-          "count": 1
-        },
-        {
           "slug": "sampling-theorem",
           "label": "標本化定理",
           "count": 1
@@ -6290,7 +6075,7 @@
         2022,
         2020
       ],
-      "taggedProblemCount": 32,
+      "taggedProblemCount": 31,
       "themes": [
         {
           "slug": "sorting-algorithms",
@@ -6345,11 +6130,6 @@
         {
           "slug": "rc-circuit-transient",
           "label": "RC回路の過渡応答",
-          "count": 1
-        },
-        {
-          "slug": "graph-search",
-          "label": "グラフ探索",
           "count": 1
         },
         {
@@ -7127,7 +6907,7 @@
         2011,
         2010
       ],
-      "taggedProblemCount": 46,
+      "taggedProblemCount": 43,
       "themes": [
         {
           "slug": "eigenvalue-eigenvector",
@@ -7195,18 +6975,8 @@
           "count": 1
         },
         {
-          "slug": "graph-search",
-          "label": "グラフ探索",
-          "count": 1
-        },
-        {
           "slug": "sorting-algorithms",
           "label": "ソートアルゴリズム",
-          "count": 1
-        },
-        {
-          "slug": "hashing",
-          "label": "ハッシュ法",
           "count": 1
         },
         {
@@ -7222,11 +6992,6 @@
         {
           "slug": "multiple-integral-polar",
           "label": "重積分と極座標",
-          "count": 1
-        },
-        {
-          "slug": "information-entropy",
-          "label": "情報エントロピー",
           "count": 1
         },
         {
@@ -7286,7 +7051,7 @@
         2023,
         2022
       ],
-      "taggedProblemCount": 18,
+      "taggedProblemCount": 16,
       "themes": [
         {
           "slug": "boundary-layer",
@@ -7306,11 +7071,6 @@
         {
           "slug": "pn-junction",
           "label": "PN接合",
-          "count": 1
-        },
-        {
-          "slug": "xrd",
-          "label": "X線回折",
           "count": 1
         },
         {
@@ -7336,11 +7096,6 @@
         {
           "slug": "harmonic-oscillator",
           "label": "調和振動子",
-          "count": 1
-        },
-        {
-          "slug": "differential-equation-series-solution",
-          "label": "微分方程式の級数解法",
           "count": 1
         }
       ],
@@ -7530,7 +7285,7 @@
         2022,
         2021
       ],
-      "taggedProblemCount": 9,
+      "taggedProblemCount": 8,
       "themes": [
         {
           "slug": "crystal-structure",
@@ -7545,11 +7300,6 @@
         {
           "slug": "carnot-cycle",
           "label": "カルノーサイクル",
-          "count": 1
-        },
-        {
-          "slug": "band-theory",
-          "label": "バンド理論",
           "count": 1
         },
         {
@@ -7588,7 +7338,7 @@
         2022,
         2021
       ],
-      "taggedProblemCount": 33,
+      "taggedProblemCount": 32,
       "themes": [
         {
           "slug": "beam-bending",
@@ -7648,11 +7398,6 @@
         {
           "slug": "bode-plot",
           "label": "ボード線図",
-          "count": 1
-        },
-        {
-          "slug": "diffusion-equation",
-          "label": "拡散方程式",
           "count": 1
         },
         {
@@ -7760,7 +7505,7 @@
         2026,
         2025
       ],
-      "taggedProblemCount": 10,
+      "taggedProblemCount": 7,
       "themes": [
         {
           "slug": "dislocation",
@@ -7768,23 +7513,8 @@
           "count": 2
         },
         {
-          "slug": "np-completeness",
-          "label": "NP完全性",
-          "count": 1
-        },
-        {
-          "slug": "xrd",
-          "label": "X線回折",
-          "count": 1
-        },
-        {
           "slug": "feedback-control",
           "label": "フィードバック制御",
-          "count": 1
-        },
-        {
-          "slug": "diffraction-interference",
-          "label": "回折・干渉",
           "count": 1
         },
         {
@@ -7836,7 +7566,7 @@
         2023,
         2022
       ],
-      "taggedProblemCount": 22,
+      "taggedProblemCount": 21,
       "themes": [
         {
           "slug": "natural-frequency",
@@ -7886,11 +7616,6 @@
         {
           "slug": "op-amp",
           "label": "オペアンプ回路",
-          "count": 1
-        },
-        {
-          "slug": "information-entropy",
-          "label": "情報エントロピー",
           "count": 1
         },
         {
@@ -7989,7 +7714,7 @@
         2013,
         2012
       ],
-      "taggedProblemCount": 81,
+      "taggedProblemCount": 79,
       "themes": [
         {
           "slug": "eigenvalue-eigenvector",
@@ -8067,18 +7792,8 @@
           "count": 1
         },
         {
-          "slug": "band-theory",
-          "label": "バンド理論",
-          "count": 1
-        },
-        {
           "slug": "fourier-transform",
           "label": "フーリエ変換",
-          "count": 1
-        },
-        {
-          "slug": "diffraction-interference",
-          "label": "回折・干渉",
           "count": 1
         },
         {
@@ -8199,7 +7914,7 @@
         2022,
         2021
       ],
-      "taggedProblemCount": 15,
+      "taggedProblemCount": 13,
       "themes": [
         {
           "slug": "regular-expressions",
@@ -8212,18 +7927,8 @@
           "count": 3
         },
         {
-          "slug": "graph-search",
-          "label": "グラフ探索",
-          "count": 1
-        },
-        {
           "slug": "sorting-algorithms",
           "label": "ソートアルゴリズム",
-          "count": 1
-        },
-        {
-          "slug": "machine-learning-basics",
-          "label": "機械学習の基礎",
           "count": 1
         },
         {
@@ -8281,7 +7986,7 @@
         2023,
         2022
       ],
-      "taggedProblemCount": 28,
+      "taggedProblemCount": 27,
       "themes": [
         {
           "slug": "transfer-function",
@@ -8312,11 +8017,6 @@
           "slug": "bode-plot",
           "label": "ボード線図",
           "count": 3
-        },
-        {
-          "slug": "z-transform",
-          "label": "Z変換",
-          "count": 1
         },
         {
           "slug": "fourier-series",
@@ -8364,7 +8064,7 @@
         2022,
         2021
       ],
-      "taggedProblemCount": 15,
+      "taggedProblemCount": 14,
       "themes": [
         {
           "slug": "eigenvalue-eigenvector",
@@ -8384,11 +8084,6 @@
         {
           "slug": "uniform-convergence",
           "label": "一様収束",
-          "count": 1
-        },
-        {
-          "slug": "diffusion-equation",
-          "label": "拡散方程式",
           "count": 1
         },
         {
@@ -8456,22 +8151,12 @@
         2023,
         2022
       ],
-      "taggedProblemCount": 16,
+      "taggedProblemCount": 11,
       "themes": [
         {
           "slug": "computational-complexity",
           "label": "計算量理論",
           "count": 3
-        },
-        {
-          "slug": "neural-networks",
-          "label": "ニューラルネットワーク",
-          "count": 2
-        },
-        {
-          "slug": "hashing",
-          "label": "ハッシュ法",
-          "count": 2
         },
         {
           "slug": "dynamic-programming",
@@ -8481,11 +8166,6 @@
         {
           "slug": "sorting-algorithms",
           "label": "ソートアルゴリズム",
-          "count": 1
-        },
-        {
-          "slug": "machine-learning-basics",
-          "label": "機械学習の基礎",
           "count": 1
         },
         {
@@ -8543,7 +8223,7 @@
         2017,
         2016
       ],
-      "taggedProblemCount": 25,
+      "taggedProblemCount": 21,
       "themes": [
         {
           "slug": "rigid-body-rotation",
@@ -8571,23 +8251,8 @@
           "count": 1
         },
         {
-          "slug": "graph-search",
-          "label": "グラフ探索",
-          "count": 1
-        },
-        {
           "slug": "sorting-algorithms",
           "label": "ソートアルゴリズム",
-          "count": 1
-        },
-        {
-          "slug": "neural-networks",
-          "label": "ニューラルネットワーク",
-          "count": 1
-        },
-        {
-          "slug": "hashing",
-          "label": "ハッシュ法",
           "count": 1
         },
         {
@@ -8618,11 +8283,6 @@
         {
           "slug": "multiple-integral-polar",
           "label": "重積分と極座標",
-          "count": 1
-        },
-        {
-          "slug": "information-entropy",
-          "label": "情報エントロピー",
           "count": 1
         }
       ],
@@ -8880,7 +8540,7 @@
         2023,
         2022
       ],
-      "taggedProblemCount": 62,
+      "taggedProblemCount": 59,
       "themes": [
         {
           "slug": "crystal-structure",
@@ -8921,11 +8581,6 @@
           "slug": "partition-function",
           "label": "分配関数",
           "count": 4
-        },
-        {
-          "slug": "band-theory",
-          "label": "バンド理論",
-          "count": 3
         },
         {
           "slug": "rigid-body-rotation",
@@ -9023,7 +8678,7 @@
         2005,
         2004
       ],
-      "taggedProblemCount": 77,
+      "taggedProblemCount": 76,
       "themes": [
         {
           "slug": "eigenvalue-eigenvector",
@@ -9089,11 +8744,6 @@
           "slug": "characteristic-function",
           "label": "特性関数",
           "count": 1
-        },
-        {
-          "slug": "differential-equation-series-solution",
-          "label": "微分方程式の級数解法",
-          "count": 1
         }
       ],
       "hubUrl": "https://inshihub.com/grad-schools/tokyo-university/graduate-school-of-mathematical-sciences",
@@ -9141,7 +8791,7 @@
         2005,
         2004
       ],
-      "taggedProblemCount": 134,
+      "taggedProblemCount": 132,
       "themes": [
         {
           "slug": "eigenvalue-eigenvector",
@@ -9216,11 +8866,6 @@
         {
           "slug": "laplace-transform",
           "label": "ラプラス変換",
-          "count": 2
-        },
-        {
-          "slug": "differential-equation-series-solution",
-          "label": "微分方程式の級数解法",
           "count": 2
         },
         {
@@ -9390,7 +9035,7 @@
         2012,
         2011
       ],
-      "taggedProblemCount": 110,
+      "taggedProblemCount": 108,
       "themes": [
         {
           "slug": "eigenvalue-eigenvector",
@@ -9488,18 +9133,8 @@
           "count": 1
         },
         {
-          "slug": "xrd",
-          "label": "X線回折",
-          "count": 1
-        },
-        {
           "slug": "taylor-expansion",
           "label": "テイラー展開",
-          "count": 1
-        },
-        {
-          "slug": "diffraction-interference",
-          "label": "回折・干渉",
           "count": 1
         },
         {
@@ -9571,7 +9206,7 @@
         2026,
         2025
       ],
-      "taggedProblemCount": 17,
+      "taggedProblemCount": 16,
       "themes": [
         {
           "slug": "eigenvalue-eigenvector",
@@ -9592,11 +9227,6 @@
           "slug": "vector-space-basis",
           "label": "線形空間・基底",
           "count": 2
-        },
-        {
-          "slug": "graph-search",
-          "label": "グラフ探索",
-          "count": 1
         },
         {
           "slug": "graph-theory",
@@ -10177,7 +9807,7 @@
         2024,
         2023
       ],
-      "taggedProblemCount": 42,
+      "taggedProblemCount": 41,
       "themes": [
         {
           "slug": "eigenvalue-eigenvector",
@@ -10245,11 +9875,6 @@
           "count": 1
         },
         {
-          "slug": "diffusion-equation",
-          "label": "拡散方程式",
-          "count": 1
-        },
-        {
           "slug": "boundary-layer",
           "label": "境界層",
           "count": 1
@@ -10308,7 +9933,7 @@
         2024,
         2023
       ],
-      "taggedProblemCount": 30,
+      "taggedProblemCount": 29,
       "themes": [
         {
           "slug": "rc-circuit-transient",
@@ -10358,11 +9983,6 @@
         {
           "slug": "rlc-circuit",
           "label": "RLC回路",
-          "count": 1
-        },
-        {
-          "slug": "graph-search",
-          "label": "グラフ探索",
           "count": 1
         },
         {
@@ -10453,7 +10073,7 @@
         2024,
         2023
       ],
-      "taggedProblemCount": 30,
+      "taggedProblemCount": 29,
       "themes": [
         {
           "slug": "rc-circuit-transient",
@@ -10503,11 +10123,6 @@
         {
           "slug": "rlc-circuit",
           "label": "RLC回路",
-          "count": 1
-        },
-        {
-          "slug": "graph-search",
-          "label": "グラフ探索",
           "count": 1
         },
         {
@@ -10596,7 +10211,7 @@
         2024,
         2023
       ],
-      "taggedProblemCount": 42,
+      "taggedProblemCount": 41,
       "themes": [
         {
           "slug": "eigenvalue-eigenvector",
@@ -10664,11 +10279,6 @@
           "count": 1
         },
         {
-          "slug": "diffusion-equation",
-          "label": "拡散方程式",
-          "count": 1
-        },
-        {
           "slug": "boundary-layer",
           "label": "境界層",
           "count": 1
@@ -10726,13 +10336,8 @@
         2021,
         2018
       ],
-      "taggedProblemCount": 2,
+      "taggedProblemCount": 1,
       "themes": [
-        {
-          "slug": "machine-learning-basics",
-          "label": "機械学習の基礎",
-          "count": 1
-        },
         {
           "slug": "residue-theorem",
           "label": "留数定理",
@@ -10909,7 +10514,7 @@
         2022,
         2021
       ],
-      "taggedProblemCount": 58,
+      "taggedProblemCount": 57,
       "themes": [
         {
           "slug": "eigenvalue-eigenvector",
@@ -11002,11 +10607,6 @@
           "count": 1
         },
         {
-          "slug": "diffusion-equation",
-          "label": "拡散方程式",
-          "count": 1
-        },
-        {
           "slug": "natural-frequency",
           "label": "固有振動数と振動系",
           "count": 1
@@ -11062,7 +10662,7 @@
         2027,
         2026
       ],
-      "taggedProblemCount": 8,
+      "taggedProblemCount": 7,
       "themes": [
         {
           "slug": "eigenvalue-eigenvector",
@@ -11073,11 +10673,6 @@
           "slug": "tree-structures",
           "label": "木構造・二分探索木",
           "count": 2
-        },
-        {
-          "slug": "hashing",
-          "label": "ハッシュ法",
-          "count": 1
         },
         {
           "slug": "vector-space-basis",
@@ -11103,7 +10698,7 @@
         2026,
         2025
       ],
-      "taggedProblemCount": 21,
+      "taggedProblemCount": 19,
       "themes": [
         {
           "slug": "crystal-structure",
@@ -11133,16 +10728,6 @@
         {
           "slug": "rc-circuit-transient",
           "label": "RC回路の過渡応答",
-          "count": 1
-        },
-        {
-          "slug": "xrd",
-          "label": "X線回折",
-          "count": 1
-        },
-        {
-          "slug": "band-theory",
-          "label": "バンド理論",
           "count": 1
         },
         {
@@ -11183,13 +10768,8 @@
         2025,
         2024
       ],
-      "taggedProblemCount": 24,
+      "taggedProblemCount": 21,
       "themes": [
-        {
-          "slug": "xrd",
-          "label": "X線回折",
-          "count": 2
-        },
         {
           "slug": "laplace-transform",
           "label": "ラプラス変換",
@@ -11233,11 +10813,6 @@
         {
           "slug": "taylor-expansion",
           "label": "テイラー展開",
-          "count": 1
-        },
-        {
-          "slug": "band-theory",
-          "label": "バンド理論",
           "count": 1
         },
         {
@@ -11303,7 +10878,7 @@
         2025,
         2024
       ],
-      "taggedProblemCount": 10,
+      "taggedProblemCount": 9,
       "themes": [
         {
           "slug": "beam-bending",
@@ -11323,11 +10898,6 @@
         {
           "slug": "bode-plot",
           "label": "ボード線図",
-          "count": 1
-        },
-        {
-          "slug": "mohr-circle",
-          "label": "モールの応力円",
           "count": 1
         },
         {
@@ -11462,7 +11032,7 @@
         2026,
         2025
       ],
-      "taggedProblemCount": 23,
+      "taggedProblemCount": 20,
       "themes": [
         {
           "slug": "eigenvalue-eigenvector",
@@ -11487,11 +11057,6 @@
         {
           "slug": "op-amp",
           "label": "オペアンプ回路",
-          "count": 2
-        },
-        {
-          "slug": "coding-theory",
-          "label": "符号理論",
           "count": 2
         },
         {
@@ -11522,11 +11087,6 @@
         {
           "slug": "potential-well",
           "label": "井戸型ポテンシャル",
-          "count": 1
-        },
-        {
-          "slug": "diffraction-interference",
-          "label": "回折・干渉",
           "count": 1
         },
         {
@@ -11567,7 +11127,7 @@
         2026,
         2025
       ],
-      "taggedProblemCount": 13,
+      "taggedProblemCount": 11,
       "themes": [
         {
           "slug": "eigenvalue-eigenvector",
@@ -11580,11 +11140,6 @@
           "count": 1
         },
         {
-          "slug": "graph-search",
-          "label": "グラフ探索",
-          "count": 1
-        },
-        {
           "slug": "graph-theory",
           "label": "グラフ理論",
           "count": 1
@@ -11592,11 +11147,6 @@
         {
           "slug": "taylor-expansion",
           "label": "テイラー展開",
-          "count": 1
-        },
-        {
-          "slug": "neural-networks",
-          "label": "ニューラルネットワーク",
           "count": 1
         },
         {
@@ -11657,7 +11207,7 @@
         2026,
         2025
       ],
-      "taggedProblemCount": 10,
+      "taggedProblemCount": 9,
       "themes": [
         {
           "slug": "fourier-transform",
@@ -11668,11 +11218,6 @@
           "slug": "eigenvalue-eigenvector",
           "label": "固有値・固有ベクトル",
           "count": 2
-        },
-        {
-          "slug": "z-transform",
-          "label": "Z変換",
-          "count": 1
         },
         {
           "slug": "multiple-integral-polar",
@@ -11717,7 +11262,7 @@
         2026,
         2025
       ],
-      "taggedProblemCount": 6,
+      "taggedProblemCount": 5,
       "themes": [
         {
           "slug": "eigenvalue-eigenvector",
@@ -11732,11 +11277,6 @@
         {
           "slug": "laplace-transform",
           "label": "ラプラス変換",
-          "count": 1
-        },
-        {
-          "slug": "diffusion-equation",
-          "label": "拡散方程式",
           "count": 1
         },
         {
@@ -11773,7 +11313,7 @@
         2025,
         2024
       ],
-      "taggedProblemCount": 43,
+      "taggedProblemCount": 39,
       "themes": [
         {
           "slug": "eigenvalue-eigenvector",
@@ -11789,11 +11329,6 @@
           "slug": "residue-theorem",
           "label": "留数定理",
           "count": 4
-        },
-        {
-          "slug": "xrd",
-          "label": "X線回折",
-          "count": 3
         },
         {
           "slug": "multiple-integral-polar",
@@ -11838,11 +11373,6 @@
         {
           "slug": "laplace-transform",
           "label": "ラプラス変換",
-          "count": 1
-        },
-        {
-          "slug": "diffusion-equation",
-          "label": "拡散方程式",
           "count": 1
         },
         {
@@ -12055,7 +11585,7 @@
         2025,
         2024
       ],
-      "taggedProblemCount": 35,
+      "taggedProblemCount": 30,
       "themes": [
         {
           "slug": "regular-expressions",
@@ -12083,11 +11613,6 @@
           "count": 3
         },
         {
-          "slug": "information-entropy",
-          "label": "情報エントロピー",
-          "count": 3
-        },
-        {
           "slug": "fourier-series",
           "label": "フーリエ級数",
           "count": 2
@@ -12105,11 +11630,6 @@
         {
           "slug": "sorting-algorithms",
           "label": "ソートアルゴリズム",
-          "count": 1
-        },
-        {
-          "slug": "hashing",
-          "label": "ハッシュ法",
           "count": 1
         },
         {
@@ -12135,11 +11655,6 @@
         {
           "slug": "computational-complexity",
           "label": "計算量理論",
-          "count": 1
-        },
-        {
-          "slug": "coding-theory",
-          "label": "符号理論",
           "count": 1
         },
         {
@@ -12810,7 +12325,7 @@
         2025,
         2024
       ],
-      "taggedProblemCount": 43,
+      "taggedProblemCount": 41,
       "themes": [
         {
           "slug": "eigenvalue-eigenvector",
@@ -12858,11 +12373,6 @@
           "count": 1
         },
         {
-          "slug": "graph-search",
-          "label": "グラフ探索",
-          "count": 1
-        },
-        {
           "slug": "graph-theory",
           "label": "グラフ理論",
           "count": 1
@@ -12900,11 +12410,6 @@
         {
           "slug": "multiple-integral-polar",
           "label": "重積分と極座標",
-          "count": 1
-        },
-        {
-          "slug": "information-entropy",
-          "label": "情報エントロピー",
           "count": 1
         },
         {
@@ -12973,7 +12478,7 @@
         2022,
         2021
       ],
-      "taggedProblemCount": 40,
+      "taggedProblemCount": 39,
       "themes": [
         {
           "slug": "eigenvalue-eigenvector",
@@ -13033,11 +12538,6 @@
         {
           "slug": "wave-function",
           "label": "波動関数",
-          "count": 1
-        },
-        {
-          "slug": "differential-equation-series-solution",
-          "label": "微分方程式の級数解法",
           "count": 1
         },
         {

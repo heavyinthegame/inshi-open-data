@@ -2405,7 +2405,7 @@
       "slug": "ochanomizu-university",
       "fullName": "お茶の水女子大学",
       "shortName": "お茶の水女子大",
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-27",
       "searchTitle": "お茶の水女子大学 人間文化創成科学研究科 数学コースの院試過去問｜数学の解答解説",
       "searchDescription": "お茶の水女子大学大学院 人間文化創成科学研究科 理学専攻 数学コースの数学について、公式の過去問の入手先と、2024〜2026年度8月実施の3回分の解答・解説PDFを案内します。",
       "intro": "お茶の水女子大学は、大学院入試の過去問題を公式サイトで公開しています。人間文化創成科学研究科 理学専攻 数学コースの博士前期課程の数学は、微分積分と線形代数の2問です。このページでは、2024〜2026年度の8月実施3回分を対象にした独自の解答・解説集を案内します。2変数関数の極値や重積分、級数の収束、直交射影や対角化を、定理の成立条件と計算の過程から説明しています。原問題の文章は教材に含みません。",
@@ -2454,6 +2454,15 @@
           "lastConfirmedAt": "2026-11-23",
           "note": "公式ページで2024〜2026年度2月期の心理学・発達臨床心理学の専門科目の問題を確認しました。解答例は掲載されていません。教材は全22問・88設問を98ページに収録します。問題本文・原図は非収録です。",
           "relatedProductPath": "/grad-schools/ochanomizu-university/graduate-school-of-humanities-and-sciences/psychology-and-clinical-psychology"
+        },
+        {
+          "departmentName": "人間文化創成科学研究科 共創工学専攻 文化情報工学コース（博士前期課程）",
+          "url": "https://www.ao.ocha.ac.jp/past_test/index.html",
+          "yearRange": "2026年度（10月期・2月期）",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-23",
+          "note": "公式ページで2026年度10月期・2月期の共創工学専攻の問題を確認しました。共創工学専攻は2026年4月に新設されたため、2025年度以前の問題はありません。解答例は掲載されていません。教材は基礎科目（確率・統計、微分方程式・線形代数）と専門科目D（情報工学）・専門科目E（人文科学）の全16問・51設問を57ページに収録します。基礎科目の小論文と人間環境工学系の専門科目は収録しません。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/ochanomizu-university/graduate-school-of-humanities-and-sciences/cooperative-major-engineering-sciences"
         }
       ]
     },
@@ -2461,7 +2470,7 @@
       "slug": "yamanashi-university",
       "fullName": "山梨大学",
       "shortName": "山梨大",
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-27",
       "searchTitle": "山梨大学 医工農学総合教育部 機械工学コースの院試過去問｜数学の解答解説",
       "searchDescription": "山梨大学大学院 医工農学総合教育部 工学専攻 機械工学コースの専門科目（数学）について、公式の過去問の入手先と、2024〜2026年度の前期募集・後期募集6回分の解答・解説PDFを案内します。",
       "intro": "山梨大学は、大学院入試の過去問題を公式サイトで公開しています。医工農学総合教育部 修士課程 工学専攻 機械工学コースの専門科目には数学があります。このページでは、2024〜2026年度の前期募集・後期募集の6回分を対象にした独自の解答・解説集を案内します。微分積分、微分方程式、線形代数などを、使う定理と計算の過程から説明しています。原問題の文章は教材に含みません。",
@@ -2474,6 +2483,15 @@
           "lastConfirmedAt": "2026-11-23",
           "note": "公式ページで2024〜2026年度の前期募集・後期募集の専門科目（数学）の問題を確認しました。解答例は掲載されていません。教材は全22問・37設問を64ページに収録します。問題本文・原図は非収録です。",
           "relatedProductPath": "/grad-schools/yamanashi-university/integrated-graduate-school-of-medicine-engineering-and-agricultural-sciences/mechanical-engineering-mathematics"
+        },
+        {
+          "departmentName": "医工農学総合教育部 工学専攻 電気電子工学コース（修士課程）",
+          "url": "https://www.yamanashi.ac.jp/admission/297",
+          "yearRange": "2024〜2026年度（前期募集・後期募集）",
+          "officialAnswerAvailability": "none",
+          "lastConfirmedAt": "2026-11-23",
+          "note": "公式ページで2024〜2026年度の前期募集・後期募集の電気電子工学コースの専門科目（電磁気学・電気回路・電子回路）の問題を確認しました。解答例は掲載されていません。教材は全42問・84設問を113ページに収録します。問題本文・原図は非収録です。",
+          "relatedProductPath": "/grad-schools/yamanashi-university/integrated-graduate-school-of-medicine-engineering-and-agricultural-sciences/electrical-and-electronic-engineering"
         }
       ]
     }
